@@ -35,3 +35,4 @@ org.telegram.messenger  # Telegram
 
 # Müzik
 com.spotify.music  # Spotify
+com.playspare.supermarket.store.simulator  # Süpermarket Mağaza Simülatörü, 2026-12-28 otomatik eklendi

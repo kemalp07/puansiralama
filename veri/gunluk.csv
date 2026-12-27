@@ -27,3 +27,32 @@ tarih,paket,ad,puan,dunya_oy,y5,y4,y3,y2,y1,toplanan,esit_ortalama,yeni,tarama
 2026-12-27,com.whatsapp,WhatsApp Messenger,4.485,250619572,78.80,7.93,3.80,1.94,7.54,100000,3.514,100000,tam
 2026-12-27,org.telegram.messenger,Telegram,3.751,17523175,61.33,5.97,4.33,3.26,25.12,52565,3.662,52565,tam
 2026-12-27,com.spotify.music,Spotify: Müzik ve Podcast'ler,4.273,36825343,71.98,9.65,4.05,2.37,11.95,100000,3.919,100000,tam
+2026-12-28,com.disney.disneyplus,Disney+,3.790,5214140,52.06,20.27,3.66,2.68,21.33,14205,2.725,1,günlük
+2026-12-28,com.netflix.mediaclient,Netflix,4.729,17452113,85.80,7.93,2.62,0.71,2.94,52806,3.585,5,günlük
+2026-12-28,com.pozitron.pegasus,Pegasus - En Uygun Uçak Bileti,4.530,166562,78.83,9.92,3.29,1.37,6.58,15299,3.313,0,günlük
+2026-12-28,com.google.android.youtube,YouTube,3.814,172779040,61.60,6.79,5.13,4.37,22.11,100045,3.360,45,günlük
+2026-12-28,com.amazon.avod.thirdpartyclient,Prime Video,4.222,5962307,71.75,8.59,3.66,2.15,13.85,14912,3.322,4,günlük
+2026-12-28,com.wbd.stream,HBO Max: TV ve Film İzleyin,4.746,6198432,83.42,12.02,2.15,0.53,1.88,3724,3.227,5,günlük
+2026-12-28,com.trgain.mikrogain,GAİN,3.634,13821,58.48,7.07,2.99,2.30,29.16,5308,2.928,1,günlük
+2026-12-28,com.turkcell.ott,"TV+: Film, Dizi & Canlı TV",4.545,390549,78.65,10.77,3.08,1.38,6.11,100003,3.495,3,günlük
+2026-12-28,com.mubi,MUBI: Özenle seçilmiş filmler,4.556,126624,71.08,20.94,3.63,1.21,3.14,1959,3.364,0,günlük
+2026-12-28,tv.twitch.android.app,Twitch: Canlı Yayın,3.788,5782312,61.58,7.78,3.30,2.53,24.81,58020,4.322,0,günlük
+2026-12-28,com.trt.tabii.android,tabii,3.377,67055,47.54,11.11,5.04,4.15,32.17,21449,2.874,3,günlük
+2026-12-28,com.exxen.android,Exxen,2.220,44972,8.39,27.40,2.09,2.07,60.05,23396,1.935,0,günlük
+2026-12-28,com.digiturk.tod.mobil,"TOD: Spor, Dizi & Film İzle",3.834,31517,61.83,7.25,6.14,2.09,22.69,8435,2.482,2,günlük
+2026-12-28,com.dogusdigital.puhutv,puhutv,2.832,161756,36.86,6.34,5.87,4.97,45.96,48277,3.932,0,günlük
+2026-12-28,com.kick.mobile,KICK: Live Streaming,3.805,371504,60.15,9.85,4.01,2.41,23.59,6244,2.310,1,günlük
+2026-12-28,com.instagram.android,Instagram,4.170,169827724,71.23,7.12,3.98,2.77,14.91,100044,3.636,44,günlük
+2026-12-28,com.zhiliaoapp.musically,TikTok - Kısa videolar & LIVE,3.992,70889713,65.65,7.59,5.04,3.71,18.01,100065,3.768,65,günlük
+2026-12-28,com.facebook.katana,Facebook,4.524,189184343,80.04,7.69,3.67,1.79,6.81,100007,3.329,7,günlük
+2026-12-28,com.twitter.android,X (Eski Twitter),4.627,25324533,84.68,6.40,1.91,0.98,6.03,100017,3.387,17,günlük
+2026-12-28,com.snapchat.android,Snapchat,4.193,39979985,68.57,10.09,5.69,3.36,12.30,100004,4.017,4,günlük
+2026-12-28,com.instagram.barcelona,Threads,4.039,2699706,65.07,9.03,6.78,3.03,16.09,7931,3.498,2,günlük
+2026-12-28,com.pinterest,Pinterest,4.355,11774991,74.26,9.54,3.83,2.19,10.18,87379,4.405,12,günlük
+2026-12-28,com.reddit.frontpage,Reddit: Forum ve Topluluklar,4.500,5000810,79.04,9.39,2.39,0.85,8.33,8891,3.960,2,günlük
+2026-12-28,com.linkedin.android,LinkedIn: Topluluk ve Ağ,4.123,3547911,70.57,6.79,3.61,2.43,16.61,9766,3.782,0,günlük
+2026-12-28,com.discord,"Discord - Konuş, Oyna, Takıl",4.270,7209252,72.00,9.53,4.22,1.98,12.27,68074,4.216,0,günlük
+2026-12-28,com.whatsapp,WhatsApp Messenger,4.485,250656116,78.80,7.93,3.80,1.94,7.54,100041,3.515,41,günlük
+2026-12-28,org.telegram.messenger,Telegram,3.752,17524730,61.35,5.98,4.32,3.25,25.10,52570,3.662,5,günlük
+2026-12-28,com.spotify.music,Spotify: Müzik ve Podcast'ler,4.273,36827596,71.97,9.65,4.05,2.38,11.95,100029,3.918,29,günlük
+2026-12-28,com.playspare.supermarket.store.simulator,Süpermarket Mağaza Simülatörü,4.523,655726,81.07,6.56,3.12,2.09,7.16,10521,3.968,10521,tam
