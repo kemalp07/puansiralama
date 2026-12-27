@@ -1,0 +1,33 @@
+name: Günlük yıldız kaydı
+
+on:
+  schedule:
+    - cron: "43 17 * * *"  # her gün 20.43 (Türkiye)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: gunluk
+
+jobs:
+  kaydet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -u takip.py
+      - name: Kayıtları repoya işle
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Günlük kayıt $(TZ=Europe/Istanbul date +%F)"
+          git pull --rebase
+          git push

@@ -1,0 +1,17 @@
+# Her gün sıradaki kelime Google Play'de aranır, listede olmayan ilk büyük uygulama eklenir.
+dizi film izle
+alışveriş
+yemek siparişi
+banka
+taksi
+müzik
+sosyal medya
+mesajlaşma
+kargo
+uçak bileti
+market
+ikinci el
+araba ilan
+canlı maç
+harita
+haber

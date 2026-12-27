@@ -1,0 +1,4 @@
+# Takip edilen uygulamalar. Her satıra bir paket adı (Google Play linkindeki id= kısmı).
+# Başına - koyarsan o uygulama takip edilmez ve otomatik de eklenmez.
+com.disney.disneyplus  # Disney+
+com.netflix.mediaclient  # Netflix
