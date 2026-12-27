@@ -203,6 +203,10 @@ def uygulama_kaydet(paket, gun, gecmis):
                 toplanan=toplanan, esit_ortalama=f"{ortalama:.3f}", yeni=yeni, tarama=tarama)
 
 
+def sayi(n):
+    return f"{int(n):,}".replace(",", ".")
+
+
 def silinen_orani(paket, yildiz):
     ilgili = [int(r["kayip"]) >= SILINDI_ESIGI for r in oku(VERI / "yildizlar" / f"{paket}.csv")
               if int(r["yildiz"]) == yildiz]
@@ -220,8 +224,8 @@ def readme_guncelle(gunluk):
         fark = f"{float(son['puan']) - float(k[-2]['puan']):+.2f}" if len(k) > 1 else "-"
         yuzde = " | ".join(f"%{float(son[f'y{i}']):.1f}" for i in range(5, 0, -1))
         t.append(f"| {son['ad'].replace('|', '/')} | **{float(son['puan']):.2f}** | {fark} | {yuzde} | "
-                 f"{int(son['toplanan']):,} | +{son['yeni']} | **{float(son['esit_ortalama']):.2f}** | "
-                 f"{float(son['puan']) - float(son['esit_ortalama']):.2f} | ".replace(",", ".") +
+                 f"{sayi(son['toplanan'])} | +{sayi(son['yeni'])} | **{float(son['esit_ortalama']):.2f}** | "
+                 f"{float(son['puan']) - float(son['esit_ortalama']):.2f} | "
                  f"{silinen_orani(paket, 5)} | {silinen_orani(paket, 1)} | {son['tarih']} |")
     bas, son = "<!-- TABLO -->", "<!-- /TABLO -->"
     metin = README.read_text(encoding="utf-8")
