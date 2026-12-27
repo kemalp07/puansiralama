@@ -2,3 +2,4 @@
 # Başına - koyarsan o uygulama takip edilmez ve otomatik de eklenmez.
 com.disney.disneyplus  # Disney+
 com.netflix.mediaclient  # Netflix
+com.pozitron.pegasus  # Pegasus - En Uygun Uçak Bileti, 2026-12-27 otomatik eklendi

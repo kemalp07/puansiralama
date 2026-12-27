@@ -3,7 +3,11 @@
 Google Play'de uygulamaların **Türkiye puanını** ve yıldız dağılımını her gün kaydeder, sonradan silinen yıldızları yakalar. Google geçmiş puanları göstermiyor, bu repo gösterir.
 
 <!-- TABLO -->
-Henüz kayıt yok. İlk çalışmadan sonra tablo burada görünür.
+| Uygulama | Türkiye puanı | Değişim | 5★ | 4★ | 3★ | 2★ | 1★ | Toplanan yıldız | Bugün yeni | Toplananların ortalaması | Silinen 5★ | Silinen 1★ | Son kayıt |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Netflix | **4.73** | - | %85.7 | %8.0 | %2.6 | %0.7 | %2.9 | 52.801 | +52801 | **3.58** | 0 (%0.0) | 0 (%0.0) | 2026-12-27 |
+| Pegasus - En Uygun Uçak Bileti | **4.53** | - | %78.8 | %9.9 | %3.3 | %1.4 | %6.6 | 15.299 | +15299 | **3.31** | 0 (%0.0) | 0 (%0.0) | 2026-12-27 |
+| Disney+ | **3.79** | - | %52.1 | %20.2 | %3.7 | %2.7 | %21.4 | 14.204 | +14204 | **2.73** | 0 (%0.0) | 0 (%0.0) | 2026-12-27 |
 <!-- /TABLO -->
 
 ## Tablo nasıl okunur
