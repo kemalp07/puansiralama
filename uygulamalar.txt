@@ -13,11 +13,11 @@ com.trgain.mikrogain  # GAİN
 com.turkcell.ott  # TV+
 com.mubi  # MUBI
 tv.twitch.android.app  # Twitch
-? tabii
-? Exxen
-? TOD
-? puhutv
-? Kick
+com.trt.tabii.android  # tabii
+com.exxen.android  # Exxen
+com.digiturk.tod.mobil  # TOD: Spor, Dizi & Film İzle
+com.dogusdigital.puhutv  # puhutv
+com.kick.mobile  # KICK: Live Streaming
 
 # Sosyal medya ve mesajlaşma
 com.instagram.android  # Instagram
