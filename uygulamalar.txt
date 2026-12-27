@@ -1,5 +1,37 @@
 # Takip edilen uygulamalar. Her satıra bir paket adı (Google Play linkindeki id= kısmı).
+# Paket adını bilmiyorsan: ? Uygulama adı
 # Başına - koyarsan o uygulama takip edilmez ve otomatik de eklenmez.
 com.disney.disneyplus  # Disney+
 com.netflix.mediaclient  # Netflix
 com.pozitron.pegasus  # Pegasus - En Uygun Uçak Bileti, 2026-12-27 otomatik eklendi
+
+# Video
+com.google.android.youtube  # YouTube
+com.amazon.avod.thirdpartyclient  # Prime Video
+com.wbd.stream  # HBO Max
+com.trgain.mikrogain  # GAİN
+com.turkcell.ott  # TV+
+com.mubi  # MUBI
+tv.twitch.android.app  # Twitch
+? tabii
+? Exxen
+? TOD
+? puhutv
+? Kick
+
+# Sosyal medya ve mesajlaşma
+com.instagram.android  # Instagram
+com.zhiliaoapp.musically  # TikTok
+com.facebook.katana  # Facebook
+com.twitter.android  # X
+com.snapchat.android  # Snapchat
+com.instagram.barcelona  # Threads
+com.pinterest  # Pinterest
+com.reddit.frontpage  # Reddit
+com.linkedin.android  # LinkedIn
+com.discord  # Discord
+com.whatsapp  # WhatsApp
+org.telegram.messenger  # Telegram
+
+# Müzik
+com.spotify.music  # Spotify

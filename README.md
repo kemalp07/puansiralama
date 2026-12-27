@@ -14,6 +14,7 @@ Google Play'de uygulamaların **Türkiye puanını** ve yıldız dağılımını
 
 - **Türkiye puanı ve yüzdeler:** Google'ın Türkiye'de gösterdiği puan. Google yeni oylara daha çok ağırlık verir, yani bütün oyların eşit ortalaması değildir.
 - **Toplananların ortalaması:** Yorumla birlikte verilmiş Türkçe yıldızların, silinenler dahil, eşit ağırlıklı ortalaması. Yorum yazanlar genelde daha kızgın olduğu için Google'ın puanından düşük çıkar.
+- **Fark:** Google'ın Türkiye puanı eksi toplananların ortalaması. Yorumsuz yıldızlar, yeni oylara verilen ağırlık ve silinen oylar bu farkı açabilir. Tek başına silme kanıtı değildir.
 - **Silinen 5★ / 1★:** Yorumla birlikte verilmiş Türkçe yıldızlardan artık görünmeyenlerin sayısı ve oranı. Yorumsuz yıldızları Google tek tek göstermediği için onlar burada sayılamaz.
 - Bir yıldız üst üste iki taramada görünmezse silinmiş sayılır. Google silmiş de olabilir, oyu veren kişi de. Tek tek kayıplar normaldir, aynı gün toplu kayıp dikkat çekicidir.
 
@@ -32,7 +33,7 @@ Yıldız, tarih ve karıştırılmış bir kayıt numarası. **Yorum metni ve ku
 
 ## Uygulama ekleme
 
-- **Elle:** `uygulamalar.txt` dosyasına paket adını yaz.
+- **Elle:** `uygulamalar.txt` dosyasına paket adını yaz. Paket adını bilmiyorsan `? Exxen` gibi başına soru işareti koyup adını yaz, sistem kendisi bulur.
 - **Otomatik:** Her gün `kelimeler.txt` içindeki sıradaki kelime aranır ve en az 100.000 oyu olan yeni bir uygulama eklenir. Liste 50 uygulamada durur.
 
 Veriler Google Play'in herkese açık sayfalarından, resmî olmayan `google-play-scraper` kütüphanesiyle alınır. Google ile bağlantısı yoktur.

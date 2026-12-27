@@ -19,6 +19,7 @@ README = KOK / "README.md"
 EN_FAZLA_UYGULAMA = 50     # otomatik ekleme bu sayıda durur
 EN_AZ_OY = 100_000         # otomatik eklenecek uygulamanın en az dünya oyu
 OY_SINIRI = 100_000        # uygulama başına en fazla bu kadar yıldız taranır
+GUNLUK_SINIR = 20_000      # günlük taramada uygulama başına üst sınır (çok büyükler için)
 GUNLUK_PENCERE = 30        # her gün son 30 günün yıldızları çekilir
 TAM_TARAMA_GUN = 7         # eski yıldızlardan silinen var mı diye 7 günde bir hepsi taranır
 SILINDI_ESIGI = 2          # üst üste bu kadar taramada görünmeyen yıldız silinmiş sayılır
@@ -56,10 +57,42 @@ def satirlar(yol):
 
 def liste_oku():
     """Takip edilenler ve '-' ile başlayan, asla eklenmeyecek olanlar."""
-    hepsi = satirlar(LISTE)
+    hepsi = [s for s in satirlar(LISTE) if not s.startswith("?")]
     takip = list(dict.fromkeys(s for s in hepsi if not s.startswith("-")))
     yasak = {s[1:].strip() for s in hepsi if s.startswith("-")}
     return [p for p in takip if p not in yasak], yasak
+
+
+def adlari_coz():
+    """'? Exxen' gibi adla yazılmış satırları Google Play'de arayıp paket adına çevirir."""
+    from google_play_scraper import search
+
+    kayitli, yeni = set(liste_oku()[0]), []
+    for satir in LISTE.read_text(encoding="utf-8").splitlines():
+        if satir.strip().startswith("?"):
+            ad = satir.strip()[1:].split("#")[0].strip()
+            bulunan = None
+            for sorgu in (ad, f"{ad} uygulaması", f"{ad} izle"):
+                try:
+                    sonuclar = search(sorgu, lang="tr", country="tr", n_hits=10)
+                except Exception as hata:
+                    print(f"{ad}: aranamadı: {hata}")
+                    break
+                bulunan = next((x for x in sonuclar if x.get("appId") and re.match(
+                    rf"{re.escape(ad)}(?!\w)", x["title"], re.IGNORECASE)), None)
+                if bulunan:
+                    break
+                time.sleep(0.5)
+            if not bulunan:
+                print(f"{ad}: Google Play'de bulunamadı")
+            else:
+                print(f"{ad}: {bulunan['title']} ({bulunan['appId']}, {bulunan.get('developer')})")
+                if bulunan["appId"] in kayitli:
+                    continue
+                kayitli.add(bulunan["appId"])
+                satir = f"{bulunan['appId']}  # {re.sub('#', ' ', bulunan['title'])}"
+        yeni.append(satir)
+    LISTE.write_text("\n".join(yeni) + "\n", encoding="utf-8")
 
 
 def yeni_uygulama_ekle(gun):
@@ -127,7 +160,7 @@ def yildizlari_cek(paket, dur):
         if imlec.token is None:
             return oylar, "" if oylar else None
         en_eski = min((t for _, t in oylar.values()), default="9999")
-        if len(oylar) >= OY_SINIRI or en_eski < dur:
+        if len(oylar) >= (GUNLUK_SINIR if dur else OY_SINIRI) or en_eski < dur:
             return oylar, en_eski
         time.sleep(0.5)
 
@@ -180,14 +213,15 @@ def readme_guncelle(gunluk):
     gecmis = {}
     for r in gunluk:
         gecmis.setdefault(r["paket"], []).append(r)
-    t = ["| Uygulama | Türkiye puanı | Değişim | 5★ | 4★ | 3★ | 2★ | 1★ | Toplanan yıldız | Bugün yeni | Toplananların ortalaması | Silinen 5★ | Silinen 1★ | Son kayıt |",
-         "|" + "---|" * 14]
+    t = ["| Uygulama | Türkiye puanı | Değişim | 5★ | 4★ | 3★ | 2★ | 1★ | Toplanan yıldız | Bugün yeni | Toplananların ortalaması | Fark | Silinen 5★ | Silinen 1★ | Son kayıt |",
+         "|" + "---|" * 15]
     for paket, k in sorted(gecmis.items(), key=lambda x: -float(x[1][-1]["puan"])):
         son = k[-1]
         fark = f"{float(son['puan']) - float(k[-2]['puan']):+.2f}" if len(k) > 1 else "-"
         yuzde = " | ".join(f"%{float(son[f'y{i}']):.1f}" for i in range(5, 0, -1))
         t.append(f"| {son['ad'].replace('|', '/')} | **{float(son['puan']):.2f}** | {fark} | {yuzde} | "
-                 f"{int(son['toplanan']):,} | +{son['yeni']} | **{float(son['esit_ortalama']):.2f}** | ".replace(",", ".") +
+                 f"{int(son['toplanan']):,} | +{son['yeni']} | **{float(son['esit_ortalama']):.2f}** | "
+                 f"{float(son['puan']) - float(son['esit_ortalama']):.2f} | ".replace(",", ".") +
                  f"{silinen_orani(paket, 5)} | {silinen_orani(paket, 1)} | {son['tarih']} |")
     bas, son = "<!-- TABLO -->", "<!-- /TABLO -->"
     metin = README.read_text(encoding="utf-8")
@@ -209,6 +243,7 @@ def main():
         except Exception as hata:
             print(f"Yeni uygulama aranamadı: {hata}")
 
+    adlari_coz()
     hatali = 0
     sira = [p for p in liste_oku()[0] if p not in yapilan]
     for paket in sira:
