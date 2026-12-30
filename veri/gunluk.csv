@@ -117,3 +117,35 @@ tarih,paket,ad,puan,dunya_oy,y5,y4,y3,y2,y1,toplanan,esit_ortalama,yeni,tarama
 2026-12-30,com.playspare.supermarket.store.simulator,Süpermarket Mağaza Simülatörü,4.519,657386,81.04,6.49,3.08,2.16,7.23,10542,3.968,7,günlük
 2026-12-30,com.dolap.android,Dolap - İkinci El Alışveriş,4.594,330680,78.17,12.13,4.59,1.15,3.97,95136,3.415,14,günlük
 2026-12-30,com.sahibinden,sahibinden #AlSatKiralaKeşfet,4.400,1206322,76.49,8.62,3.22,1.70,9.97,100000,4.089,100000,tam
+2026-12-31,com.disney.disneyplus,Disney+,3.792,5216233,52.00,20.40,3.64,2.66,21.29,14213,2.725,2,günlük
+2026-12-31,com.netflix.mediaclient,Netflix,4.730,17496826,85.86,7.88,2.61,0.71,2.93,52834,3.585,11,günlük
+2026-12-31,com.pozitron.pegasus,Pegasus - En Uygun Uçak Bileti,4.530,166559,78.83,9.92,3.29,1.37,6.59,15302,3.313,0,günlük
+2026-12-31,com.google.android.youtube,YouTube,3.817,172786919,61.71,6.78,5.10,4.35,22.06,100187,3.360,32,günlük
+2026-12-31,com.amazon.avod.thirdpartyclient,Prime Video,4.230,5972510,71.85,8.65,3.76,2.09,13.65,14926,3.320,6,günlük
+2026-12-31,com.wbd.stream,HBO Max: TV ve Film İzleyin,4.743,6230965,83.39,11.96,2.15,0.51,1.98,3744,3.228,6,günlük
+2026-12-31,com.trgain.mikrogain,GAİN,3.639,13831,58.65,7.03,2.97,2.29,29.06,5310,2.928,1,günlük
+2026-12-31,com.turkcell.ott,"TV+: Film, Dizi & Canlı TV",4.546,390858,78.72,10.73,3.09,1.39,6.08,100021,3.495,8,günlük
+2026-12-31,com.mubi,MUBI: Özenle seçilmiş filmler,4.550,126917,71.04,20.70,3.82,1.16,3.27,1962,3.361,0,günlük
+2026-12-31,tv.twitch.android.app,Twitch: Canlı Yayın,3.788,5782471,61.58,7.79,3.30,2.53,24.80,58022,4.322,0,günlük
+2026-12-31,com.trt.tabii.android,tabii,3.377,67073,47.51,11.11,5.07,4.15,32.15,21452,2.874,0,günlük
+2026-12-31,com.exxen.android,Exxen,2.227,44990,8.38,27.65,2.07,2.07,59.83,23403,1.935,3,günlük
+2026-12-31,com.digiturk.tod.mobil,"TOD: Spor, Dizi & Film İzle",3.819,31530,61.46,7.24,6.14,2.11,23.06,8452,2.479,13,günlük
+2026-12-31,com.dogusdigital.puhutv,puhutv,2.831,161741,36.85,6.36,5.83,4.96,45.99,48278,3.932,0,günlük
+2026-12-31,com.kick.mobile,KICK: Live Streaming,3.801,373069,60.00,9.90,4.00,2.41,23.69,6254,2.311,5,günlük
+2026-12-31,com.instagram.android,Instagram,4.170,169838956,71.24,7.11,3.98,2.76,14.90,100204,3.635,44,günlük
+2026-12-31,com.zhiliaoapp.musically,TikTok - Kısa videolar & LIVE,3.992,70912611,65.65,7.59,5.04,3.71,18.00,100309,3.768,67,günlük
+2026-12-31,com.facebook.katana,Facebook,4.523,189256191,80.01,7.69,3.68,1.80,6.82,100053,3.329,22,günlük
+2026-12-31,com.twitter.android,X (Eski Twitter),4.634,25362886,84.91,6.35,1.89,0.98,5.87,100064,3.387,23,günlük
+2026-12-31,com.snapchat.android,Snapchat,4.193,39986828,68.58,10.09,5.67,3.36,12.30,100034,4.017,7,günlük
+2026-12-31,com.instagram.barcelona,Threads,4.041,2701813,65.13,8.99,6.83,2.98,16.08,7949,3.498,8,günlük
+2026-12-31,com.pinterest,Pinterest,4.354,11778823,74.26,9.51,3.84,2.19,10.21,87427,4.405,13,günlük
+2026-12-31,com.reddit.frontpage,Reddit: Forum ve Topluluklar,4.495,5007074,78.96,9.35,2.40,0.85,8.44,8903,3.957,6,günlük
+2026-12-31,com.linkedin.android,LinkedIn: Topluluk ve Ağ,4.119,3548690,70.46,6.79,3.63,2.43,16.68,9772,3.781,3,günlük
+2026-12-31,com.discord,"Discord - Konuş, Oyna, Takıl",4.271,7215821,72.03,9.51,4.21,1.98,12.27,68079,4.216,2,günlük
+2026-12-31,com.whatsapp,WhatsApp Messenger,4.481,250835585,78.71,7.90,3.81,1.96,7.62,100203,3.515,42,günlük
+2026-12-31,org.telegram.messenger,Telegram,3.754,17531652,61.41,5.96,4.33,3.24,25.07,52598,3.662,13,günlük
+2026-12-31,com.spotify.music,Spotify: Müzik ve Podcast'ler,4.272,36838957,71.95,9.65,4.06,2.37,11.98,100146,3.919,39,günlük
+2026-12-31,com.playspare.supermarket.store.simulator,Süpermarket Mağaza Simülatörü,4.517,658137,81.01,6.45,3.06,2.14,7.34,10550,3.968,8,günlük
+2026-12-31,com.dolap.android,Dolap - İkinci El Alışveriş,4.594,330850,78.17,12.14,4.58,1.14,3.96,95150,3.415,14,günlük
+2026-12-31,com.sahibinden,sahibinden #AlSatKiralaKeşfet,4.399,1206258,76.49,8.62,3.22,1.70,9.98,100021,4.089,21,günlük
+2026-12-31,com.digiturk.ligtv,beIN SPORTS Türkiye,4.480,171279,80.97,6.26,2.02,1.27,9.48,33604,2.725,33604,tam
