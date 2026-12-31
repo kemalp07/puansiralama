@@ -149,3 +149,36 @@ tarih,paket,ad,puan,dunya_oy,y5,y4,y3,y2,y1,toplanan,esit_ortalama,yeni,tarama
 2026-12-31,com.dolap.android,Dolap - İkinci El Alışveriş,4.594,330850,78.17,12.14,4.58,1.14,3.96,95150,3.415,14,günlük
 2026-12-31,com.sahibinden,sahibinden #AlSatKiralaKeşfet,4.399,1206258,76.49,8.62,3.22,1.70,9.98,100021,4.089,21,günlük
 2026-12-31,com.digiturk.ligtv,beIN SPORTS Türkiye,4.480,171279,80.97,6.26,2.02,1.27,9.48,33604,2.725,33604,tam
+2027-01-01,com.disney.disneyplus,Disney+,3.792,5216882,52.01,20.42,3.63,2.66,21.28,14215,2.725,2,günlük
+2027-01-01,com.netflix.mediaclient,Netflix,4.730,17508905,85.85,7.91,2.60,0.72,2.92,52841,3.585,7,günlük
+2027-01-01,com.pozitron.pegasus,Pegasus - En Uygun Uçak Bileti,4.530,166560,78.83,9.92,3.29,1.37,6.59,15303,3.313,1,günlük
+2027-01-01,com.google.android.youtube,YouTube,3.817,172791662,61.71,6.78,5.10,4.36,22.06,100246,3.360,59,günlük
+2027-01-01,com.amazon.avod.thirdpartyclient,Prime Video,4.230,5975443,71.87,8.63,3.77,2.12,13.62,14930,3.320,4,günlük
+2027-01-01,com.wbd.stream,HBO Max: TV ve Film İzleyin,4.744,6239223,83.50,11.88,2.15,0.52,1.95,3747,3.228,3,günlük
+2027-01-01,com.trgain.mikrogain,GAİN,3.639,13831,58.65,7.03,2.97,2.29,29.06,5310,2.928,0,günlük
+2027-01-01,com.turkcell.ott,"TV+: Film, Dizi & Canlı TV",4.547,390938,78.72,10.74,3.09,1.38,6.06,100027,3.495,6,günlük
+2027-01-01,com.mubi,MUBI: Özenle seçilmiş filmler,4.551,127000,71.07,20.70,3.82,1.16,3.26,1962,3.361,0,günlük
+2027-01-01,tv.twitch.android.app,Twitch: Canlı Yayın,3.788,5782539,61.57,7.79,3.30,2.53,24.81,58022,4.322,0,günlük
+2027-01-01,com.trt.tabii.android,tabii,3.377,67081,47.51,11.14,5.06,4.15,32.14,21454,2.874,2,günlük
+2027-01-01,com.exxen.android,Exxen,2.230,44997,8.40,27.72,2.07,2.07,59.74,23403,1.935,0,günlük
+2027-01-01,com.digiturk.tod.mobil,"TOD: Spor, Dizi & Film İzle",3.812,31539,61.29,7.22,6.12,2.10,23.27,8457,2.478,5,günlük
+2027-01-01,com.dogusdigital.puhutv,puhutv,2.831,161735,36.85,6.36,5.83,4.96,45.99,48278,3.932,0,günlük
+2027-01-01,com.kick.mobile,KICK: Live Streaming,3.799,373558,59.89,10.00,3.96,2.42,23.73,6255,2.311,1,günlük
+2027-01-01,com.instagram.android,Instagram,4.170,169845459,71.24,7.11,3.98,2.76,14.90,100259,3.635,55,günlük
+2027-01-01,com.zhiliaoapp.musically,TikTok - Kısa videolar & LIVE,3.992,70920169,65.65,7.59,5.05,3.71,18.00,100361,3.768,52,günlük
+2027-01-01,com.facebook.katana,Facebook,4.523,189282158,80.01,7.70,3.67,1.79,6.83,100060,3.329,7,günlük
+2027-01-01,com.twitter.android,X (Eski Twitter),4.637,25374255,84.99,6.33,1.88,0.98,5.83,100082,3.387,18,günlük
+2027-01-01,com.snapchat.android,Snapchat,4.192,39989008,68.57,10.09,5.67,3.36,12.31,100049,4.017,15,günlük
+2027-01-01,com.instagram.barcelona,Threads,4.045,2702404,65.28,8.97,6.78,2.91,16.06,7950,3.498,1,günlük
+2027-01-01,com.pinterest,Pinterest,4.354,11780126,74.26,9.50,3.84,2.19,10.22,87433,4.405,6,günlük
+2027-01-01,com.reddit.frontpage,Reddit: Forum ve Topluluklar,4.493,5008902,78.94,9.31,2.40,0.87,8.49,8908,3.956,5,günlük
+2027-01-01,com.linkedin.android,LinkedIn: Topluluk ve Ağ,4.117,3548982,70.39,6.80,3.67,2.41,16.72,9772,3.781,0,günlük
+2027-01-01,com.discord,"Discord - Konuş, Oyna, Takıl",4.271,7217884,72.04,9.51,4.21,1.98,12.26,68080,4.216,1,günlük
+2027-01-01,com.whatsapp,WhatsApp Messenger,4.481,250895802,78.70,7.90,3.81,1.96,7.62,100261,3.515,58,günlük
+2027-01-01,org.telegram.messenger,Telegram,3.754,17535973,61.42,5.95,4.33,3.23,25.07,52606,3.662,8,günlük
+2027-01-01,com.spotify.music,Spotify: Müzik ve Podcast'ler,4.271,36842970,71.92,9.65,4.06,2.37,12.00,100177,3.918,31,günlük
+2027-01-01,com.playspare.supermarket.store.simulator,Süpermarket Mağaza Simülatörü,4.518,658902,81.10,6.41,3.01,2.12,7.36,10562,3.969,12,günlük
+2027-01-01,com.dolap.android,Dolap - İkinci El Alışveriş,4.589,331001,78.03,12.12,4.60,1.15,4.09,95165,3.415,15,günlük
+2027-01-01,com.sahibinden,sahibinden #AlSatKiralaKeşfet,4.399,1206239,76.48,8.62,3.22,1.70,9.98,100042,4.089,21,günlük
+2027-01-01,com.digiturk.ligtv,beIN SPORTS Türkiye,4.480,171245,80.98,6.26,2.02,1.27,9.47,33604,2.725,0,günlük
+2027-01-01,com.google.android.apps.maps,Google Haritalar,4.113,19645796,70.31,6.29,4.06,3.07,16.27,78501,3.481,78501,tam
