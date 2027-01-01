@@ -40,3 +40,4 @@ com.dolap.android  # Dolap - İkinci El Alışveriş, 2026-12-29 otomatik eklend
 com.sahibinden  # sahibinden  AlSatKiralaKeşfet, 2026-12-30 otomatik eklendi
 com.digiturk.ligtv  # beIN SPORTS Türkiye, 2026-12-31 otomatik eklendi
 com.google.android.apps.maps  # Google Haritalar, 2027-01-01 otomatik eklendi
+com.google.android.apps.magazines  # Google Haberler, 2027-01-02 otomatik eklendi
