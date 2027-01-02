@@ -54,13 +54,15 @@ Google Play'de uygulamaların **Türkiye puanını** ve yıldız dağılımını
 Yıldız, tarih ve karıştırılmış bir kayıt numarası. **Yorum metni ve kullanıcı adı kaydedilmez.**
 
 - `veri/gunluk.csv`: her uygulamanın günlük puanı, yüzdeleri ve dünya toplam oyu
-- `veri/yildizlar/`: uygulama başına toplanan Türkçe yıldızlar (en fazla en yeni 100.000)
+- `veri/yildizlar/`: uygulama başına toplanan Türkçe yıldızlar, yıllara bölünmüş
+- `veri/derin.csv`: hangi büyük uygulamanın eski yıldızlarının ne zaman tarandığı
 
 ## Nasıl çalışır
 
-1. **İlk gün:** Uygulamanın bütün Türkçe yıldızları çekilir.
+1. **İlk gün:** Uygulamanın Türkçe yıldızları çekilir, en yeni 100.000 taneye kadar.
 2. **Her gün:** Yalnızca son 30 günün yıldızları çekilir, yeniler toplamın üstüne eklenir, ortalama güncellenir.
-3. **Haftada bir:** Eskilerden silinen var mı diye hepsi yeniden taranır.
+3. **Haftada bir:** Eskilerden silinen var mı diye en yeni 100.000 yıldız yeniden taranır.
+4. **Büyük uygulamalar:** 100.000 yıldızı aşanların daha eski yıldızları sırayla, günde bir uygulama olmak üzere en eskisine kadar çekilir. Sırası gelmemiş uygulamanın ortalaması yalnızca en yeni yıldızlarını kapsar.
 
 ## Uygulama ekleme
 

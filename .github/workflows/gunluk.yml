@@ -31,3 +31,15 @@ jobs:
           git commit -m "Günlük kayıt $(TZ=Europe/Istanbul date +%F)"
           git pull --rebase
           git push
+      - name: Sıradaki büyük uygulamanın eski yıldızları
+        run: python -u takip.py derin
+      - name: Eski yıldızları repoya işle
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Derin tarama $(TZ=Europe/Istanbul date +%F)"
+          git pull --rebase
+          git push
